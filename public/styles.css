@@ -1,0 +1,171 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: #f3f5f8;
+    color: #1f2937;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 440px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+h1 {
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    color: #6b7280;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background: #1d4ed8;
+}
+
+.hidden {
+    display: none;
+}
+
+.alert {
+    padding: 12px 14px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 0.92rem;
+}
+
+.alert.error {
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+.result-card {
+    margin-top: 22px;
+    padding: 16px;
+    border-radius: 10px;
+    border-left: 5px solid;
+}
+
+.result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.badge {
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.bmi-value {
+    font-size: 1.15rem;
+}
+
+.result-message {
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+}
+
+.result-meta {
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+/* Цветовые категории */
+.result-card.underweight {
+    background: #eff6ff;
+    border-color: #3b82f6;
+}
+.result-card.underweight .badge {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.result-card.normal {
+    background: #ecfdf5;
+    border-color: #10b981;
+}
+.result-card.normal .badge {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.result-card.overweight {
+    background: #fefce8;
+    border-color: #eab308;
+}
+.result-card.overweight .badge {
+    background: #fef08a;
+    color: #854d0e;
+}
+
+.result-card.obese {
+    background: #fef2f2;
+    border-color: #ef4444;
+}
+.result-card.obese .badge {
+    background: #fecaca;
+    color: #991b1b;
+}
